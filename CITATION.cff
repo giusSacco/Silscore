@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use Silscore in your research, please cite the manuscript below."
 type: software
 title: Silscore
-version: 0.1.0
+version: 1.0.0
+license: GPL-3.0-only
 repository-code: https://github.com/giusSacco/Silscore
 authors:
   - family-names: Sacco
@@ -19,6 +20,7 @@ authors:
     given-names: Giovanni
 preferred-citation:
   type: unpublished
+  status: preprint
   title: >-
     Silscore: modelling siRNA potency with positional thermodynamics and
     data-selected nucleotide-identity terms

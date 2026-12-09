@@ -4,11 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "silscore"
-version = "0.1.0"
+version = "1.0.0"
 description = "Physics-based prediction of siRNA silencing efficacy"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "LicenseRef-Proprietary"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
 dependencies = [
   "numpy>=1.24",
   "scipy>=1.10",

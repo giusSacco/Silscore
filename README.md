@@ -164,3 +164,9 @@ data-selected nucleotide-identity terms* [Preprint]. arXiv.
 [arXiv:2611.15812](https://arxiv.org/abs/2611.15812).
 
 See the manuscript's Methods and Supplementary Information for analysis details.
+
+## License
+
+The Silscore software is licensed under the [GNU General Public License, version 3](LICENSE)
+(`GPL-3.0-only`). See [data/SOURCES.md](data/SOURCES.md) for the sources of
+third-party materials and derived benchmark data.
